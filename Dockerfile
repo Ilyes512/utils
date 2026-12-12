@@ -33,7 +33,7 @@ RUN echo "@task https://dl.cloudsmith.io/public/task/task/alpine/v$(cut -d. -f1,
         openssl~=3.5 \
         wireguard-tools-wg~=1.0 \
         github-cli~=2.106 \
-        task@task~=3.54 \
+        task@task~=3.55 \
     && apk add --no-cache --upgrade --no-progress --virtual .usermod \
         shadow~=4.20 \
     && usermod --shell /bin/bash root \
